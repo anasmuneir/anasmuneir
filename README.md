@@ -18,7 +18,9 @@
 - <b><a href="https://github.com/anasmuneir/Cloud-Security-Projects/tree/main/04-terraform-aws-secure-vpc-ec2">AWS Secure VPC and EC2 Deployment with Terraform *(In Progress)* </a></b>
 
 ## 🏆 Certifications
-- AWS Certified Cloud Practitioner *(In Progress)*
+- AWS Certified Cloud Practitioner
+- SC-900 *(In Progress)*
+- Certified Claude Architect *(In Progress)*
 
 
 <h2> 🤳 Connect with me:</h2>
